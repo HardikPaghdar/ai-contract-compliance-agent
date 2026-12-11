@@ -1,0 +1,20 @@
+[
+  {
+    "id": "CT-101",
+    "title": "Vendor agreement",
+    "text": "Payment due within 30 days. Renewal notice required 60 days before expiry.",
+    "expiry": "2027-01-15"
+  },
+  {
+    "id": "CT-102",
+    "title": "Service agreement",
+    "text": "Service availability target 99.9%. Payment due within 15 days.",
+    "expiry": "2027-06-01"
+  },
+  {
+    "id": "CT-103",
+    "title": "Supplier agreement",
+    "text": "Renewal notice required 30 days before expiry.",
+    "expiry": "2027-01-02"
+  }
+]
