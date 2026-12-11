@@ -1,0 +1,32 @@
+{
+  "info": {
+    "name": "Contract Intelligence",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Records",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8000/api/records"
+      }
+    },
+    {
+      "name": "Ask",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://localhost:8000/api/ask",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"question\":\"What are the renewal notice requirements?\"}"
+        }
+      }
+    }
+  ]
+}
